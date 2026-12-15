@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me | Obed Onsoti</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="header">
+    <a href="index.html" class="logo">OBED<span>.</span></a>
+
+    <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+
+    <nav class="navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="hobbies.html">Hobbies</a>
+        <a href="contacts.html" class="active">Contacts</a>
+    </nav>
+</header>
+
+<main class="page-container">
+
+    <section class="page-banner">
+        <p>LET'S CONNECT</p>
+        <h1>Contact Me</h1>
+        <p>Have a question? Feel free to get in touch.</p>
+    </section>
+
+    <section class="contact-layout">
+
+        <div class="contact-info">
+            <h2>My Contact Information</h2>
+
+            <div class="contact-item">
+                <span>👤</span>
+                <div>
+                    <h3>Name</h3>
+                    <p>Obed Onsoti</p>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <span>📞</span>
+                <div>
+                    <h3>Phone</h3>
+                    <p><a href="tel:+254117746200">+254117746200</a></p>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <span>✉️</span>
+                <div>
+                    <h3>Email</h3>
+                    <p>
+                        <a href="mailto:ogutaobed@gmail.com">
+                            ogutaobed@gmail.com
+                        </a>
+                    </p>
+                </div>
+            </div>
+
+            <a class="btn primary email-button"
+               href="mailto:ogutaobed@gmail.com">
+                Email Me
+            </a>
+        </div>
+
+        <div class="contact-form-box">
+            <h2>Send Me a Message</h2>
+
+            <form id="contactForm">
+
+    <label for="name">Your Name *</label>
+    <input type="text" id="name" name="name"
+           placeholder="Enter your name" required>
+
+    <label for="email">Email Address *</label>
+    <input type="email" id="email" name="email"
+           placeholder="Enter your email" required>
+
+    <label for="subject">Message Subject *</label>
+    <input type="text" id="subject" name="subject"
+           placeholder="Enter subject" required>
+
+    <label for="message">Your Message *</label>
+    <textarea id="message" name="message"
+              placeholder="Write your message here..."
+              required></textarea>
+
+    <label class="checkbox-label">
+        <input type="checkbox" id="copyMessage">
+        E-mail a copy of this message to your own address.
+    </label>
+
+    <button type="submit" class="btn primary">
+        Send Message →
+    </button>
+
+</form>
+        </div>
+
+    </section>
+
+</main>
+
+<footer class="footer">
+    <p>© 2026 Obed Onsoti. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
